@@ -10,7 +10,7 @@ export function ContactPreview() {
       <div className="absolute inset-0 tech-grid opacity-20 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
-        
+
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-xs uppercase tracking-widest text-cyan-400 font-bold block mb-3">
@@ -46,9 +46,9 @@ export function ContactPreview() {
             </div>
             <div className="flex flex-col">
               <span className="text-[10px] text-slate-500 font-mono uppercase">WHATSAPP DIRECTO</span>
-              <a 
-                href="https://wa.me/51979798186" 
-                target="_blank" 
+              <a
+                href="https://wa.me/51979798186"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="text-base font-bold text-slate-200 hover:text-cyan-400 transition-colors mt-1 flex items-center gap-1.5"
               >
@@ -66,15 +66,15 @@ export function ContactPreview() {
             </div>
             <div className="flex flex-col">
               <span className="text-[10px] text-slate-500 font-mono uppercase">DIRECCIÓN FISCAL y TIENDA</span>
-              <a 
+              <a
                 href="https://maps.google.com/?q=JR+PACHITEA+290,+Cercado+de+Lima,+Peru"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-base font-bold text-slate-200 hover:text-cyan-400 transition-colors mt-1 truncate max-w-[170px]"
               >
-                JR. PACHITEA 290
+                CAL. LIZARDO MONTERO CENTRO PO MZ. G1
               </a>
-              <span className="text-xs text-slate-400 mt-1 leading-relaxed">Cercado de Lima, Perú.</span>
+              <span className="text-xs text-slate-400 mt-1 leading-relaxed">PUNTA HERMOSA - LIMA - LIMA - PUNTA HERMOSA</span>
             </div>
           </div>
 

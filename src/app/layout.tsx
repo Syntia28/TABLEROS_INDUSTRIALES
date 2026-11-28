@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { ThreeBackground } from "./components/ThreeBackground";
 import { FloatingWhatsapp } from "./components/FloatingWhatsapp";
-import { TechCursor } from "./components/TechCursor";
 import { ClientLayout } from "./components/ClientLayout";
 import Script from "next/script";
 
@@ -45,7 +44,6 @@ export default function RootLayout({
           {children}
         </ClientLayout>
         <FloatingWhatsapp />
-        <TechCursor />
 
         {/* Marcado de Datos Estructurados JSON-LD */}
         <Script
@@ -64,8 +62,8 @@ export default function RootLayout({
               "priceRange": "$$",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "JR. PACHITEA 290",
-                "addressLocality": "Cercado de Lima",
+                "streetAddress": "CAL. LIZARDO MONTERO CENTRO PO MZ. G1",
+                "addressLocality": "PUNTA HERMOSA",
                 "addressRegion": "Lima",
                 "postalCode": "15001",
                 "addressCountry": "PE"

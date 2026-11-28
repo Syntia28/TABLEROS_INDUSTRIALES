@@ -10,21 +10,21 @@ export function Contact() {
     service: 'Tableros a Medida',
     message: ''
   });
-  
+
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
+
     // Create WhatsApp message link with prefilled details
     const text = `Hola AUTOMATIZACION INDUSTRIAL,\n\nMi nombre es *${formData.name}*.\nMi teléfono de contacto es *${formData.phone}*.\nEstoy interesado en el servicio de: *${formData.service}*.\n\n*Mensaje:* ${formData.message}`;
-    
+
     const waUrl = `https://wa.me/51979798186?text=${encodeURIComponent(text)}`;
-    
+
     // Open in new window
     window.open(waUrl, '_blank');
     setSubmitted(true);
-    
+
     // Reset status after a few seconds
     setTimeout(() => {
       setSubmitted(false);
@@ -37,7 +37,7 @@ export function Contact() {
       <div className="absolute inset-0 tech-grid opacity-20 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-xs uppercase tracking-widest text-accent-cyan font-bold block mb-3">
@@ -52,10 +52,10 @@ export function Contact() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-          
+
           {/* Left Side: Contact Information Cards (5 columns) */}
           <div className="lg:col-span-5 flex flex-col gap-6">
-            
+
             {/* Card 1: Phones */}
             <div className="glass-panel p-6 rounded-2xl border border-cyan-500/10 flex items-start gap-4">
               <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0">
@@ -77,9 +77,9 @@ export function Contact() {
               </div>
               <div className="flex flex-col">
                 <span className="text-xs text-slate-500 font-mono uppercase">WHATSAPP DIRECTO</span>
-                <a 
-                  href="https://wa.me/51979798186" 
-                  target="_blank" 
+                <a
+                  href="https://wa.me/51979798186"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-lg font-bold text-slate-200 hover:text-accent-cyan transition-colors mt-1 flex items-center gap-1.5"
                 >
@@ -97,15 +97,15 @@ export function Contact() {
               </div>
               <div className="flex flex-col">
                 <span className="text-xs text-slate-500 font-mono uppercase">DIRECCIÓN FISCAL Y TIENDA</span>
-                <a 
-                  href="https://maps.google.com/?q=JR+PACHITEA+290+CERCADO+DE+LIMA" 
-                  target="_blank" 
+                <a
+                  href="https://maps.google.com/?q=CAL+LIZARDO+MONTERO+CENTRO+PO+MZ+G1+PUNTA+HERMOSA"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm font-bold text-slate-200 hover:text-accent-cyan transition-colors mt-1"
                 >
-                  JR PACHITEA 290, Cercado de Lima
+                  CAL. LIZARDO MONTERO CENTRO PO MZ. G1
                 </a>
-                <span className="text-xs text-slate-400 mt-1">Ubicación céntrica para recojo de mercadería y componentes.</span>
+                <span className="text-xs text-slate-400 mt-1">PUNTA HERMOSA - LIMA - LIMA - PUNTA HERMOSA</span>
               </div>
             </div>
 
@@ -131,13 +131,13 @@ export function Contact() {
           <div className="lg:col-span-7">
             <div className="glass-panel rounded-3xl p-6 sm:p-8 border border-cyan-500/15 relative overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/5 rounded-full filter blur-2xl pointer-events-none" />
-              
+
               <h3 className="text-lg sm:text-xl font-bold text-slate-200 mb-6">
                 Formulario de Cotización Rápida
               </h3>
 
               <form onSubmit={handleSubmit} className="space-y-5">
-                
+
                 {/* Name */}
                 <div className="flex flex-col gap-1.5">
                   <label htmlFor="name" className="text-xs font-mono text-slate-400 uppercase">

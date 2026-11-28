@@ -89,7 +89,7 @@ export function Footer() {
                 className="flex items-start gap-3 text-slate-400 hover:text-cyan-400 transition-colors group"
               >
                 <MapPin className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5 group-hover:animate-bounce" />
-                <span className="leading-snug">JR. PACHITEA 290, <br /><span className="text-xs text-slate-500">Cercado de Lima, Perú</span></span>
+                <span className="leading-snug">CAL. LIZARDO MONTERO CENTRO PO MZ. G1  <br /><span className="text-xs text-slate-500">PUNTA HERMOSA - LIMA - LIMA - PUNTA HERMOSA</span></span>
               </a>
 
               <a

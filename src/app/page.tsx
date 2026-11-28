@@ -1,6 +1,7 @@
 import React from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
+import { TablerosCarousel } from './components/TablerosCarousel';
 import { VideoShowcase } from './components/VideoShowcase';
 import { WhyChooseUs } from './components/WhyChooseUs';
 import { ServicesPreview } from './components/ServicesPreview';
@@ -21,6 +22,9 @@ export default function Home() {
       <main className="flex-1">
         {/* Welcome Hero / Animated Logo */}
         <Hero />
+
+        {/* Carrusel Comercial de Tableros Eléctricos */}
+        <TablerosCarousel />
 
         {/* Demostración en Video HD de Acabados & Técnica Especializada */}
         <VideoShowcase />
