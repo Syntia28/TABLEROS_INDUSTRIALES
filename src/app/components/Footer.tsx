@@ -83,7 +83,7 @@ export function Footer() {
             </h4>
             <div className="space-y-3.5 text-sm font-medium">
               <a
-                href="https://maps.google.com/?q=JR+PACHITEA+290,+Cercado+de+Lima,+Peru"
+                href="https://maps.app.goo.gl/aWSG4BXzrrTaLMs88"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-start gap-3 text-slate-400 hover:text-cyan-400 transition-colors group"

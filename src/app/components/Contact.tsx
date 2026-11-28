@@ -98,7 +98,7 @@ export function Contact() {
               <div className="flex flex-col">
                 <span className="text-xs text-slate-500 font-mono uppercase">DIRECCIÓN FISCAL Y TIENDA</span>
                 <a
-                  href="https://maps.google.com/?q=CAL+LIZARDO+MONTERO+CENTRO+PO+MZ+G1+PUNTA+HERMOSA"
+                  href="https://maps.app.goo.gl/aWSG4BXzrrTaLMs88"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm font-bold text-slate-200 hover:text-accent-cyan transition-colors mt-1"

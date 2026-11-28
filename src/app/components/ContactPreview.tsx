@@ -67,7 +67,7 @@ export function ContactPreview() {
             <div className="flex flex-col">
               <span className="text-[10px] text-slate-500 font-mono uppercase">DIRECCIÓN FISCAL y TIENDA</span>
               <a
-                href="https://maps.google.com/?q=JR+PACHITEA+290,+Cercado+de+Lima,+Peru"
+                href="https://maps.app.goo.gl/aWSG4BXzrrTaLMs88"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-base font-bold text-slate-200 hover:text-cyan-400 transition-colors mt-1 truncate max-w-[170px]"
