@@ -279,7 +279,7 @@ export function TablerosCarousel() {
                 >
                   <Image
                     src={`/FOTO DE TABLEROS/${slide.file}`}
-                    alt={`${slide.title} - Fabricación A.I. Tableros Industriales`}
+                    alt={`${slide.title} - Fabricación A.I Tableros Industriales`}
                     fill
                     sizes="(max-width: 640px) 86vw, (max-width: 1024px) 48vw, 32vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-105"

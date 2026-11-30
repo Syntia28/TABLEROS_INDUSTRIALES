@@ -46,7 +46,7 @@ export function Hero() {
             </motion.div>
 
             <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-[5.2rem] font-black tracking-tight sm:tracking-[-3px] lg:tracking-[-4px] leading-tight sm:leading-none">
-              <span className="sr-only">A.I. Tableros Industriales S.A.C. | Fabricantes de los Mejores Tableros Industriales y Automatización Eléctrica en Lima, Perú</span>
+              <span className="sr-only">A.I Tableros Industriales S.A.C. | Fabricantes de los Mejores Tableros Industriales y Automatización Eléctrica en Lima, Perú</span>
               <motion.span
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}

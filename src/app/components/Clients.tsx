@@ -11,7 +11,7 @@ export function Clients() {
       name: 'C y C Contratistas', 
       segment: 'Inmobiliario y Construcción',
       logo: '/LOGOCLIENTE/CyC.jpg',
-      description: 'Empresa constructora líder en el desarrollo de edificaciones residenciales y comerciales. Confió en A.I. Tableros Industriales S.A.C. para el diseño, fabricación y montaje de tableros eléctricos de distribución y fuerza general, garantizando seguridad y eficiencia en sus proyectos.',
+      description: 'Empresa constructora líder en el desarrollo de edificaciones residenciales y comerciales. Confió en A.I Tableros Industriales S.A.C. para el diseño, fabricación y montaje de tableros eléctricos de distribución y fuerza general, garantizando seguridad y eficiencia en sus proyectos.',
       highlights: [
         'Tableros de Distribución General y de Servicios Comunes.',
         'Certificación y cumplimiento estricto con la norma IEC 61439.',

@@ -7,7 +7,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Derechos Reservados y Términos Legales',
-  description: 'Aviso legal, derechos reservados y términos de propiedad intelectual de A.I. Tableros Industriales S.A.C. RUC 20606132901 en Lima, Perú.',
+  description: 'Aviso legal, derechos reservados y términos de propiedad intelectual de A.I Tableros Industriales S.A.C. RUC 20606132901 en Lima, Perú.',
 };
 
 export default function DerechosReservadosPage() {
@@ -41,7 +41,7 @@ export default function DerechosReservadosPage() {
             <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
               Derechos Reservados <br />
               <span className="bg-gradient-to-r from-cyan-300 via-sky-200 to-blue-400 bg-clip-text text-transparent">
-                A.I. TABLEROS INDUSTRIALES S.A.C.
+                A.I TABLEROS INDUSTRIALES S.A.C.
               </span>
             </h1>
 
@@ -77,7 +77,7 @@ export default function DerechosReservadosPage() {
                 <h2 className="text-xl font-bold text-white">1. Titularidad y Propiedad Intelectual</h2>
               </div>
               <p className="text-sm text-slate-300 leading-relaxed space-y-3">
-                Los derechos de propiedad intelectual sobre el contenido de esta página web (incluyendo textos, arquitectura técnica de tableros eléctricos, esquemas EPLAN, diagramas de automatización, videos demostrativos, fotografías de proyectos en taller e imagotipo corporativo) pertenecen de forma exclusiva a <strong>A.I. TABLEROS INDUSTRIALES S.A.C.</strong>
+                Los derechos de propiedad intelectual sobre el contenido de esta página web (incluyendo textos, arquitectura técnica de tableros eléctricos, esquemas EPLAN, diagramas de automatización, videos demostrativos, fotografías de proyectos en taller e imagotipo corporativo) pertenecen de forma exclusiva a <strong>A.I TABLEROS INDUSTRIALES S.A.C.</strong>
               </p>
               <ul className="mt-4 space-y-2 text-xs sm:text-sm text-slate-400">
                 <li className="flex items-start gap-2">

@@ -1,8 +1,8 @@
 'use client';
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  ToggleLeft, ToggleRight, Layers, Gauge, Shield, ShieldAlert, 
+import {
+  ToggleLeft, ToggleRight, Layers, Gauge, Shield, ShieldAlert,
   ChevronLeft, ChevronRight, X, Maximize2, Download, MessageSquare,
   Cpu, Zap, Settings, Droplet, Activity, Split
 } from 'lucide-react';
@@ -123,8 +123,8 @@ export function Products() {
     }
   ];
 
-  const filteredCategories = activeCategory === 'all' 
-    ? productCategories 
+  const filteredCategories = activeCategory === 'all'
+    ? productCategories
     : productCategories.filter(cat => cat.category === activeCategory);
 
   return (
@@ -132,7 +132,7 @@ export function Products() {
       <div className="absolute inset-0 tech-grid opacity-20 pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Header */}
         <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-16 gap-6">
           <span className="text-xs uppercase tracking-widest text-accent-cyan font-bold block">
@@ -142,26 +142,25 @@ export function Products() {
             Nuestros Tableros Eléctricos Industriales
           </h2>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl glass-panel p-6 rounded-2xl border border-cyan-500/10 shadow-[0_0_30px_rgba(0,240,255,0.03)] mt-2">
-            En <strong className="text-accent-cyan font-extrabold">A.I. Tableros Industriales S.A.C.</strong> ofrecemos soluciones integrales en diseño, fabricación, ensamblaje e implementación de tableros eléctricos industriales, desarrollados para garantizar seguridad, eficiencia, control y continuidad operativa en distintos procesos y sectores productivos.
+            En <strong className="text-accent-cyan font-extrabold">A.I Tableros Industriales S.A.C.</strong> ofrecemos soluciones integrales en diseño, fabricación, ensamblaje e implementación de tableros eléctricos industriales, desarrollados para garantizar seguridad, eficiencia, control y continuidad operativa en distintos procesos y sectores productivos.
           </p>
-          
+
           {/* Tabs Filter */}
           <div className="flex flex-wrap justify-center gap-2 bg-slate-900/80 p-1.5 rounded-2xl border border-cyan-500/10 mt-6">
             {['all', 'potencia', 'control', 'automatizacion', 'especiales'].map((cat) => (
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300 ${
-                  activeCategory === cat 
+                className={`px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-300 ${activeCategory === cat
                     ? 'bg-accent-cyan text-slate-950 font-extrabold shadow-[0_0_15px_rgba(0,240,255,0.4)]'
                     : 'text-slate-400 hover:text-slate-200'
-                }`}
+                  }`}
               >
-                {cat === 'all' 
-                  ? 'Ver Todos' 
-                  : cat === 'potencia' 
-                    ? 'Potencia y Fuerza' 
-                    : cat === 'control' 
+                {cat === 'all'
+                  ? 'Ver Todos'
+                  : cat === 'potencia'
+                    ? 'Potencia y Fuerza'
+                    : cat === 'control'
                       ? 'Control'
                       : cat === 'automatizacion'
                         ? 'Automatización'
@@ -187,7 +186,7 @@ export function Products() {
                   className="glass-panel glass-panel-hover rounded-3xl p-6 flex flex-col justify-between border border-cyan-500/10 relative group overflow-hidden"
                 >
                   <div className="absolute top-0 right-0 w-32 h-32 bg-blue-600/5 rounded-full filter blur-2xl group-hover:bg-blue-600/10 transition-all duration-500" />
-                  
+
                   <div>
                     {/* Visual Card Image */}
                     <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-slate-950/40 border border-cyan-500/5 mb-5 group-hover:border-cyan-500/20 transition-all duration-300">
@@ -226,7 +225,7 @@ export function Products() {
                     <div className="flex items-center justify-between pt-4 border-t border-cyan-500/5">
                       <span className="text-slate-500 text-[10px] font-mono uppercase">Cat: {product.category}</span>
                       <a
-                        href={`https://wa.me/51979798186?text=Hola,%20deseo%20cotizar%20un%20${encodeURIComponent(product.title)}%20con%20A.I.%20Tableros%20Industriales`}
+                        href={`https://wa.me/51979798186?text=Hola,%20deseo%20cotizar%20un%20${encodeURIComponent(product.title)}%20con%20A.I%20Tableros%20Industriales`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-xs font-extrabold text-accent-cyan hover:text-cyan-300 flex items-center gap-1 group/btn"
@@ -286,7 +285,7 @@ export function Products() {
                     </div>
                   </div>
                 </div>
-                
+
                 {/* Image Caption/Label */}
                 <div className="mt-2.5 px-1 pb-1 flex items-center justify-between text-slate-400">
                   <span className="text-[10px] font-mono font-bold text-accent-cyan">PROYECTO</span>
@@ -339,11 +338,11 @@ export function Products() {
                       className="max-h-10 max-w-full object-contain filter grayscale opacity-40 brightness-[1.2] group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300"
                     />
                   </div>
-                  
+
                   <span className="text-xs font-bold text-slate-300 group-hover:text-accent-cyan transition-colors truncate w-full">
                     {brand.name}
                   </span>
-                  
+
                   <span className="text-[9px] text-slate-500 font-mono uppercase tracking-wider mt-1 block">
                     {brand.type} • {brand.origin}
                   </span>
@@ -374,7 +373,7 @@ export function Products() {
                   Imagen {selectedImageIndex + 1} de {panelImages.length} • Proyecto {panelImages[selectedImageIndex]}
                 </span>
               </div>
-              
+
               <button
                 onClick={() => setSelectedImageIndex(null)}
                 className="w-10 h-10 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center hover:border-red-500/50 hover:text-red-400 transition-colors cursor-pointer"
